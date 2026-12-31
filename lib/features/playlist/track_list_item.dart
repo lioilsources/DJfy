@@ -4,6 +4,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../app/theme.dart';
+import '../../l10n/l10n.dart';
 import '../../models/track.dart';
 import '../deck/deck_cubit.dart';
 import '../deck/deck_registry.dart';
@@ -49,7 +50,7 @@ class TrackListItem extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                 ),
                 Text(
-                  playable ? track.artist : '${track.artist} · není na SoundCloudu',
+                  playable ? track.artist : context.l10n.trackNotOnSoundcloud(track.artist),
                   style: const TextStyle(color: Colors.white54, fontSize: 11),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -109,7 +110,7 @@ class DeckButtons extends StatelessWidget {
                   ScaffoldMessenger.of(context)
                     ..hideCurrentSnackBar()
                     ..showSnackBar(SnackBar(
-                      content: Text('${track.title} → DECK $id'),
+                      content: Text(context.l10n.trackSentToDeck(track.title, id)),
                       duration: const Duration(seconds: 1),
                     ));
                 },

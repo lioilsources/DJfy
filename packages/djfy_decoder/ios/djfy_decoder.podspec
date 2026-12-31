@@ -11,7 +11,7 @@ Whole-file MP3 decoding to 16-bit PCM (dr_mp3 via FFI).
                        DESC
   s.homepage         = 'https://github.com/lioilsources/DJfy'
   s.license          = { :file => '../LICENSE' }
-  s.author           = { 'DJfy' => 'oldrich.vorechovsky.jr@gmail.com' }
+  s.author           = { 'DJfy' => 'business@olin.now' }
 
   # This will ensure the source files in Classes/ are included in the native
   # builds of apps using this FFI plugin. Podspec does not support relative

@@ -8,6 +8,7 @@ import 'package:just_audio/just_audio.dart' show ProcessingState;
 
 import '../../core/beat_clock.dart';
 import '../../core/platter.dart';
+import '../../l10n/l10n.dart';
 import '../../models/deck_config.dart';
 import '../../models/fx.dart';
 import '../../models/track.dart';
@@ -111,7 +112,7 @@ class DeckCubit extends Cubit<DeckState> {
   /// deck. A newer load or [eject] silently supersedes this one.
   Future<void> loadTrack(Track track, {bool streaming = false}) async {
     if (!streaming && track.soundcloudStreamUrl == null) {
-      emit(DeckError(state.config, 'Skladba není na SoundCloudu'));
+      emit(DeckError(state.config, deviceStrings().errorNotOnSoundcloud));
       return;
     }
     final gen = ++_loadGen;

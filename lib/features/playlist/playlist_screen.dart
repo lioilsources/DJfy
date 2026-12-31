@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../app/theme.dart';
+import '../../l10n/l10n.dart';
 import '../deck/deck_registry.dart';
 import 'playlist_cubit.dart';
 import 'playlist_state.dart';
@@ -33,8 +34,8 @@ class SearchBarButton extends StatelessWidget {
       builder: (context, state) {
         final label = switch (state) {
           PlaylistLoaded(:final seed) => '${seed.artist} — ${seed.title}',
-          PlaylistSearching(:final query) => 'Hledám "$query"…',
-          _ => 'Hledat skladbu…',
+          PlaylistSearching(:final query) => context.l10n.searchingFor(query),
+          _ => context.l10n.searchTrackHint,
         };
         return Material(
           color: kCardBg,
@@ -60,7 +61,7 @@ class SearchBarButton extends StatelessWidget {
                   ),
                   if (state is PlaylistLoaded)
                     Text(
-                      '${state.tracks.length + 1} skladeb',
+                      context.l10n.playlistTrackCount(state.tracks.length + 1),
                       style: const TextStyle(color: Colors.white38, fontSize: 11),
                     ),
                 ],
@@ -100,8 +101,8 @@ class _SearchScreenState extends State<SearchScreen> {
           autofocus: idle,
           textInputAction: TextInputAction.search,
           style: const TextStyle(color: Colors.white, fontSize: 15),
-          decoration: const InputDecoration(
-            hintText: 'Interpret nebo Interpret - Song…',
+          decoration: InputDecoration(
+            hintText: context.l10n.playlistSearchHint,
             border: InputBorder.none,
             enabledBorder: InputBorder.none,
             focusedBorder: InputBorder.none,
@@ -123,8 +124,8 @@ class _SearchScreenState extends State<SearchScreen> {
             child: BlocBuilder<PlaylistCubit, PlaylistState>(
               builder: (context, state) {
                 return switch (state) {
-                  PlaylistIdle() => const Center(
-                    child: Text('Zadej kapelu nebo song', style: TextStyle(color: Colors.white38)),
+                  PlaylistIdle() => Center(
+                    child: Text(context.l10n.playlistIdle, style: const TextStyle(color: Colors.white38)),
                   ),
                   PlaylistSearching(:final query) => Center(
                     child: Column(
@@ -132,7 +133,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       children: [
                         const CircularProgressIndicator(color: kNeonCyan, strokeWidth: 2),
                         const SizedBox(height: 8),
-                        Text('Hledám "$query"…', style: const TextStyle(color: Colors.white54, fontSize: 12)),
+                        Text(context.l10n.searchingFor(query), style: const TextStyle(color: Colors.white54, fontSize: 12)),
                       ],
                     ),
                   ),
@@ -141,11 +142,11 @@ class _SearchScreenState extends State<SearchScreen> {
                     children: [
                       TrackListItem(track: seed, isSeed: true),
                       if (tracks.isNotEmpty) ...[
-                        const Padding(
-                          padding: EdgeInsets.fromLTRB(16, 8, 16, 4),
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
                           child: Text(
-                            'Podobné (seřazeno dle BPM)',
-                            style: TextStyle(color: Colors.white38, fontSize: 10, letterSpacing: 1),
+                            context.l10n.similarByBpm,
+                            style: const TextStyle(color: Colors.white38, fontSize: 10, letterSpacing: 1),
                           ),
                         ),
                         ...tracks.map((t) => TrackListItem(track: t)),
@@ -165,7 +166,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     child: Padding(
                       padding: const EdgeInsets.all(16),
                       child: Text(
-                        'Chyba: $message',
+                        context.l10n.errorWithMessage(message),
                         style: const TextStyle(color: Colors.redAccent),
                         textAlign: TextAlign.center,
                       ),

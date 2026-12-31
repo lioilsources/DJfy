@@ -3,6 +3,7 @@ import 'package:dj_deckify/features/deck/deck_registry.dart';
 import 'package:dj_deckify/features/deck/deck_state.dart';
 import 'package:dj_deckify/features/mixer/mixer_cubit.dart';
 import 'package:dj_deckify/features/playlist/track_list_item.dart';
+import 'package:dj_deckify/l10n/app_localizations.dart';
 import 'package:dj_deckify/models/deck_config.dart';
 import 'package:dj_deckify/models/track.dart';
 import 'package:flutter/material.dart';
@@ -35,6 +36,9 @@ void main() {
   });
 
   Future<void> pump(WidgetTester tester, Track track) => tester.pumpWidget(MaterialApp(
+        locale: const Locale('cs'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
         home: Scaffold(
           body: BlocProvider.value(value: decks, child: TrackListItem(track: track)),
         ),

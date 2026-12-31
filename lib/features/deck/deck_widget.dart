@@ -7,6 +7,7 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../app/theme.dart';
 import '../../core/extensions.dart';
+import '../../l10n/l10n.dart';
 import '../../models/deck_config.dart';
 import '../../models/track.dart';
 import '../playlist/playlist_screen.dart';
@@ -119,7 +120,7 @@ class _Header extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(12, 8, 8, 4),
+      padding: const EdgeInsetsDirectional.fromSTEB(12, 8, 8, 4),
       child: Row(
         children: [
           Text(
@@ -146,8 +147,8 @@ class _Header extends StatelessWidget {
                 track != null
                     ? '${track!.artist} — ${track!.title}'
                     : state.config.partyRole == null
-                        ? 'Vybrat skladbu…'
-                        : 'Čeká na frontu',
+                        ? context.l10n.deckPickTrack
+                        : context.l10n.deckWaitingForQueue,
                 style: TextStyle(
                   color: track == null && state.config.partyRole == null ? kNeonCyan : Colors.white70,
                   fontSize: 11,
@@ -406,7 +407,7 @@ class _SlipToggle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Tooltip(
-      message: 'Slip: po scratchi skladba pokračuje, jako by nebyl',
+      message: context.l10n.slipTooltip,
       child: GestureDetector(
         onTap: onTap,
         child: Container(
@@ -653,7 +654,7 @@ class _EqKillRow extends StatelessWidget {
           final (type, label, icon, color) = s;
           final active = enabled && (config.eqBands[type] ?? true);
           return Tooltip(
-            message: enabled ? '' : 'DSP nedostupné (HLS stream)',
+            message: enabled ? '' : context.l10n.dspUnavailable,
             child: GestureDetector(
               onTap: enabled ? () => cubit.toggleEqBand(type) : null,
               child: AnimatedContainer(
@@ -768,7 +769,7 @@ class _SliderRow extends StatelessWidget {
           child: Text(
             label,
             style: const TextStyle(color: Colors.white54, fontSize: 10),
-            textAlign: TextAlign.right,
+            textAlign: TextAlign.end,
           ),
         ),
       ],
