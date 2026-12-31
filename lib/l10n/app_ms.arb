@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Tiada trek seterusnya ditemui – tambah satu ke baris gilir",
   "toastPickingNext": "Memilih trek seterusnya…",
   "toastCannotPlay": "Tidak dapat memainkan “{title}” – melangkau",
-  "relayUnavailable": "Relay tidak tersedia: {error}"
+  "relayUnavailable": "Relay tidak tersedia: {error}",
+  "deckPickTrack": "Pilih trek…",
+  "searchTrackHint": "Cari trek…",
+  "slipTooltip": "Slip: selepas scratch, trek diteruskan seolah-olah tiada apa berlaku",
+  "fxNeedsDecoded": "Hanya untuk trek yang dinyahkod ke dalam memori",
+  "fxLatchRelease": "Lepaskan kesan",
+  "fxLatchHold": "Tahan kesan tanpa jari",
+  "errorNotOnSoundcloud": "Trek tiada di SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · tiada di SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Trek: {count}"
 }

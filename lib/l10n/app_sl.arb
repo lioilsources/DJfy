@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Nisem našel naslednje skladbe – dodaj kakšno v vrsto",
   "toastPickingNext": "Izbiram naslednjo skladbo…",
   "toastCannotPlay": "Skladbe »{title}« ni mogoče predvajati – preskakujem",
-  "relayUnavailable": "Relay ni na voljo: {error}"
+  "relayUnavailable": "Relay ni na voljo: {error}",
+  "deckPickTrack": "Izberi skladbo…",
+  "searchTrackHint": "Poišči skladbo…",
+  "slipTooltip": "Slip: po scratchu skladba teče naprej, kot da se ni nič zgodilo",
+  "fxNeedsDecoded": "Samo za skladbe, dekodirane v pomnilnik",
+  "fxLatchRelease": "Spusti učinek",
+  "fxLatchHold": "Drži učinek tudi brez prsta",
+  "errorNotOnSoundcloud": "Skladbe ni na SoundCloudu",
+  "trackNotOnSoundcloud": "{artist} · ni na SoundCloudu",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Skladbe: {count}"
 }

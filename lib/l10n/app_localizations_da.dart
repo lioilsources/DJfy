@@ -192,4 +192,41 @@ class AppLocalizationsDa extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay ikke tilgængelig: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Vælg et nummer…';
+
+  @override
+  String get searchTrackHint => 'Søg efter et nummer…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: efter et scratch fortsætter nummeret, som om intet var hændt';
+
+  @override
+  String get fxNeedsDecoded => 'Kun for numre, der er afkodet i hukommelsen';
+
+  @override
+  String get fxLatchRelease => 'Slip effekten';
+
+  @override
+  String get fxLatchHold => 'Hold effekten uden finger';
+
+  @override
+  String get errorNotOnSoundcloud => 'Nummeret findes ikke på SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · findes ikke på SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Numre: $count';
+  }
 }

@@ -188,4 +188,40 @@ class AppLocalizationsKo extends AppLocalizations {
   String relayUnavailable(String error) {
     return '릴레이에 연결할 수 없음: $error';
   }
+
+  @override
+  String get deckPickTrack => '트랙 선택…';
+
+  @override
+  String get searchTrackHint => '트랙 검색…';
+
+  @override
+  String get slipTooltip => 'Slip: 스크래치 후에도 트랙은 아무 일 없었던 듯 이어집니다';
+
+  @override
+  String get fxNeedsDecoded => '메모리에 디코딩된 트랙에서만 사용할 수 있어요';
+
+  @override
+  String get fxLatchRelease => '이펙트 해제';
+
+  @override
+  String get fxLatchHold => '손을 떼도 이펙트 유지';
+
+  @override
+  String get errorNotOnSoundcloud => 'SoundCloud에 없는 트랙이에요';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud에 없음';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return '트랙: $count';
+  }
 }

@@ -53,5 +53,15 @@
   "toastNoNextTrack": "അടുത്ത ട്രാക്ക് കിട്ടിയില്ല – ക്യൂവിലേക്ക് എന്തെങ്കിലും ചേർക്കുക",
   "toastPickingNext": "അടുത്ത ട്രാക്ക് തിരഞ്ഞെടുക്കുന്നു…",
   "toastCannotPlay": "“{title}” പ്ലേ ചെയ്യാനാകുന്നില്ല – ഒഴിവാക്കുന്നു",
-  "relayUnavailable": "റിലേ ലഭ്യമല്ല: {error}"
+  "relayUnavailable": "റിലേ ലഭ്യമല്ല: {error}",
+  "deckPickTrack": "ഒരു ട്രാക്ക് തിരഞ്ഞെടുക്കൂ…",
+  "searchTrackHint": "ട്രാക്ക് തിരയൂ…",
+  "slipTooltip": "Slip: സ്ക്രാച്ചിന് ശേഷം ട്രാക്ക് ഒന്നും സംഭവിക്കാത്തതുപോലെ തുടരും",
+  "fxNeedsDecoded": "മെമ്മറിയിലേക്ക് ഡീകോഡ് ചെയ്ത ട്രാക്കുകൾക്ക് മാത്രം",
+  "fxLatchRelease": "ഇഫക്റ്റ് വിടുക",
+  "fxLatchHold": "വിരൽ ഇല്ലാതെയും ഇഫക്റ്റ് പിടിച്ചുനിർത്തുക",
+  "errorNotOnSoundcloud": "ട്രാക്ക് SoundCloud-ൽ ഇല്ല",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud-ൽ ഇല്ല",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ട്രാക്കുകൾ: {count}"
 }

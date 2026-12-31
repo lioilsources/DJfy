@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Kein weiterer Track gefunden – füge einen zur Warteschlange hinzu",
   "toastPickingNext": "Nächster Track wird ausgewählt…",
   "toastCannotPlay": "„{title}“ lässt sich nicht abspielen – wird übersprungen",
-  "relayUnavailable": "Relay nicht erreichbar: {error}"
+  "relayUnavailable": "Relay nicht erreichbar: {error}",
+  "deckPickTrack": "Track auswählen…",
+  "searchTrackHint": "Track suchen…",
+  "slipTooltip": "Slip: Nach dem Scratch läuft der Track weiter, als wäre nichts gewesen",
+  "fxNeedsDecoded": "Nur für Tracks, die in den Speicher dekodiert sind",
+  "fxLatchRelease": "Effekt loslassen",
+  "fxLatchHold": "Effekt auch ohne Finger halten",
+  "errorNotOnSoundcloud": "Der Track ist nicht auf SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · nicht auf SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Tracks: {count}"
 }

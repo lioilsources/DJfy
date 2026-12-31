@@ -53,5 +53,15 @@
   "toastNoNextTrack": "לא מצאתי רצועה נוספת – הוסף משהו לתור",
   "toastPickingNext": "בוחר את הרצועה הבאה…",
   "toastCannotPlay": "אי אפשר לנגן את „{title}” – מדלג",
-  "relayUnavailable": "שרת הממסר לא זמין: {error}"
+  "relayUnavailable": "שרת הממסר לא זמין: {error}",
+  "deckPickTrack": "בחר רצועה…",
+  "searchTrackHint": "חפש רצועה…",
+  "slipTooltip": "Slip: אחרי סקרץ׳ הרצועה ממשיכה כאילו לא קרה דבר",
+  "fxNeedsDecoded": "רק לרצועות שפוענחו לזיכרון",
+  "fxLatchRelease": "שחרר את האפקט",
+  "fxLatchHold": "החזק את האפקט גם בלי אצבע",
+  "errorNotOnSoundcloud": "הרצועה לא נמצאת ב-SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · לא ב-SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "רצועות: {count}"
 }

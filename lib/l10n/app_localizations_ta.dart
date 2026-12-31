@@ -192,4 +192,42 @@ class AppLocalizationsTa extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'ரிலே கிடைக்கவில்லை: $error';
   }
+
+  @override
+  String get deckPickTrack => 'ஒரு டிராக்கைத் தேர்ந்தெடுக்கவும்…';
+
+  @override
+  String get searchTrackHint => 'டிராக்கைத் தேடவும்…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: ஸ்கிராட்சுக்குப் பிறகு டிராக் எதுவும் நடக்காதது போல் தொடரும்';
+
+  @override
+  String get fxNeedsDecoded =>
+      'நினைவகத்தில் டிகோட் செய்யப்பட்ட டிராக்குகளுக்கு மட்டும்';
+
+  @override
+  String get fxLatchRelease => 'எஃபெக்டை விடுவிக்கவும்';
+
+  @override
+  String get fxLatchHold => 'விரல் இல்லாமலும் எஃபெக்டைப் பிடித்திருக்கவும்';
+
+  @override
+  String get errorNotOnSoundcloud => 'டிராக் SoundCloud-இல் இல்லை';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud-இல் இல்லை';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'டிராக்குகள்: $count';
+  }
 }

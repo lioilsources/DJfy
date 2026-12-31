@@ -193,4 +193,41 @@ class AppLocalizationsEl extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Το relay δεν είναι διαθέσιμο: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Διάλεξε ένα κομμάτι…';
+
+  @override
+  String get searchTrackHint => 'Αναζήτηση κομματιού…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: μετά το scratch το κομμάτι συνεχίζει σαν να μη συνέβη τίποτα';
+
+  @override
+  String get fxNeedsDecoded => 'Μόνο για κομμάτια αποκωδικοποιημένα στη μνήμη';
+
+  @override
+  String get fxLatchRelease => 'Άφησε το εφέ';
+
+  @override
+  String get fxLatchHold => 'Κράτα το εφέ χωρίς δάχτυλο';
+
+  @override
+  String get errorNotOnSoundcloud => 'Το κομμάτι δεν υπάρχει στο SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · δεν υπάρχει στο SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Κομμάτια: $count';
+  }
 }

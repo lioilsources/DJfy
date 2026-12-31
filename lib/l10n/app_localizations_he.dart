@@ -190,4 +190,40 @@ class AppLocalizationsHe extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'שרת הממסר לא זמין: $error';
   }
+
+  @override
+  String get deckPickTrack => 'בחר רצועה…';
+
+  @override
+  String get searchTrackHint => 'חפש רצועה…';
+
+  @override
+  String get slipTooltip => 'Slip: אחרי סקרץ׳ הרצועה ממשיכה כאילו לא קרה דבר';
+
+  @override
+  String get fxNeedsDecoded => 'רק לרצועות שפוענחו לזיכרון';
+
+  @override
+  String get fxLatchRelease => 'שחרר את האפקט';
+
+  @override
+  String get fxLatchHold => 'החזק את האפקט גם בלי אצבע';
+
+  @override
+  String get errorNotOnSoundcloud => 'הרצועה לא נמצאת ב-SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · לא ב-SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'רצועות: $count';
+  }
 }

@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Fant ikke flere spor – legg til et i køen",
   "toastPickingNext": "Velger neste spor…",
   "toastCannotPlay": "Kan ikke spille «{title}» – hopper over",
-  "relayUnavailable": "Relay ikke tilgjengelig: {error}"
+  "relayUnavailable": "Relay ikke tilgjengelig: {error}",
+  "deckPickTrack": "Velg et spor…",
+  "searchTrackHint": "Søk etter et spor…",
+  "slipTooltip": "Slip: etter en scratch fortsetter sporet som om ingenting hadde skjedd",
+  "fxNeedsDecoded": "Bare for spor som er dekodet i minnet",
+  "fxLatchRelease": "Slipp effekten",
+  "fxLatchHold": "Hold effekten uten finger",
+  "errorNotOnSoundcloud": "Sporet finnes ikke på SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · finnes ikke på SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Spor: {count}"
 }

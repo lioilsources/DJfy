@@ -191,4 +191,41 @@ class AppLocalizationsTr extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay kullanılamıyor: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Bir parça seç…';
+
+  @override
+  String get searchTrackHint => 'Parça ara…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: scratch’ten sonra parça hiçbir şey olmamış gibi devam eder';
+
+  @override
+  String get fxNeedsDecoded => 'Yalnızca belleğe çözülmüş parçalar için';
+
+  @override
+  String get fxLatchRelease => 'Efekti bırak';
+
+  @override
+  String get fxLatchHold => 'Efekti parmak olmadan tut';
+
+  @override
+  String get errorNotOnSoundcloud => 'Parça SoundCloud’da yok';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud’da yok';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Parça: $count';
+  }
 }

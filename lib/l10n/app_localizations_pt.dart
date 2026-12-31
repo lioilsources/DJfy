@@ -193,6 +193,43 @@ class AppLocalizationsPt extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay indisponível: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Escolha uma faixa…';
+
+  @override
+  String get searchTrackHint => 'Procure uma faixa…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: depois de um scratch a faixa continua como se nada tivesse acontecido';
+
+  @override
+  String get fxNeedsDecoded => 'Só para faixas decodificadas na memória';
+
+  @override
+  String get fxLatchRelease => 'Soltar o efeito';
+
+  @override
+  String get fxLatchHold => 'Manter o efeito sem o dedo';
+
+  @override
+  String get errorNotOnSoundcloud => 'A faixa não está no SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · não está no SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Faixas: $count';
+  }
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -384,6 +421,43 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String relayUnavailable(String error) {
     return 'Relay indisponível: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Escolha uma faixa…';
+
+  @override
+  String get searchTrackHint => 'Procure uma faixa…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: depois de um scratch a faixa continua como se nada tivesse acontecido';
+
+  @override
+  String get fxNeedsDecoded => 'Só para faixas decodificadas na memória';
+
+  @override
+  String get fxLatchRelease => 'Soltar o efeito';
+
+  @override
+  String get fxLatchHold => 'Manter o efeito sem o dedo';
+
+  @override
+  String get errorNotOnSoundcloud => 'A faixa não está no SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · não está no SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Faixas: $count';
+  }
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -574,5 +648,42 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String relayUnavailable(String error) {
     return 'Relay indisponível: $error';
+  }
+
+  @override
+  String get deckPickTrack => 'Escolhe uma faixa…';
+
+  @override
+  String get searchTrackHint => 'Procura uma faixa…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: depois de um scratch a faixa continua como se nada tivesse acontecido';
+
+  @override
+  String get fxNeedsDecoded => 'Só para faixas descodificadas na memória';
+
+  @override
+  String get fxLatchRelease => 'Largar o efeito';
+
+  @override
+  String get fxLatchHold => 'Manter o efeito sem o dedo';
+
+  @override
+  String get errorNotOnSoundcloud => 'A faixa não está no SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · não está no SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Faixas: $count';
   }
 }

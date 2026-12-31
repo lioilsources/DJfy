@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Nie znalazłem kolejnego utworu – dodaj jakiś do kolejki",
   "toastPickingNext": "Wybieram kolejny utwór…",
   "toastCannotPlay": "Nie można odtworzyć „{title}” – pomijam",
-  "relayUnavailable": "Relay niedostępny: {error}"
+  "relayUnavailable": "Relay niedostępny: {error}",
+  "deckPickTrack": "Wybierz utwór…",
+  "searchTrackHint": "Szukaj utworu…",
+  "slipTooltip": "Slip: po scratchu utwór leci dalej, jakby nic się nie stało",
+  "fxNeedsDecoded": "Tylko dla utworów zdekodowanych do pamięci",
+  "fxLatchRelease": "Puść efekt",
+  "fxLatchHold": "Przytrzymaj efekt bez palca",
+  "errorNotOnSoundcloud": "Tego utworu nie ma w SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · brak w SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Utwory: {count}"
 }

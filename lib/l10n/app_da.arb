@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Fandt ikke flere numre – tilføj et til køen",
   "toastPickingNext": "Vælger næste nummer…",
   "toastCannotPlay": "Kan ikke afspille “{title}” – springer over",
-  "relayUnavailable": "Relay ikke tilgængelig: {error}"
+  "relayUnavailable": "Relay ikke tilgængelig: {error}",
+  "deckPickTrack": "Vælg et nummer…",
+  "searchTrackHint": "Søg efter et nummer…",
+  "slipTooltip": "Slip: efter et scratch fortsætter nummeret, som om intet var hændt",
+  "fxNeedsDecoded": "Kun for numre, der er afkodet i hukommelsen",
+  "fxLatchRelease": "Slip effekten",
+  "fxLatchHold": "Hold effekten uden finger",
+  "errorNotOnSoundcloud": "Nummeret findes ikke på SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · findes ikke på SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Numre: {count}"
 }

@@ -191,4 +191,41 @@ class AppLocalizationsRo extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay indisponibil: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Alege o piesă…';
+
+  @override
+  String get searchTrackHint => 'Caută o piesă…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: după un scratch piesa continuă ca și cum nu s-ar fi întâmplat nimic';
+
+  @override
+  String get fxNeedsDecoded => 'Doar pentru piese decodate în memorie';
+
+  @override
+  String get fxLatchRelease => 'Eliberează efectul';
+
+  @override
+  String get fxLatchHold => 'Ține efectul și fără deget';
+
+  @override
+  String get errorNotOnSoundcloud => 'Piesa nu e pe SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · nu e pe SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Piese: $count';
+  }
 }

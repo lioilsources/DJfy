@@ -188,4 +188,40 @@ class AppLocalizationsJa extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'リレーに接続できません: $error';
   }
+
+  @override
+  String get deckPickTrack => 'トラックを選ぶ…';
+
+  @override
+  String get searchTrackHint => 'トラックを検索…';
+
+  @override
+  String get slipTooltip => 'Slip：スクラッチの後も、何もなかったようにトラックが進みます';
+
+  @override
+  String get fxNeedsDecoded => 'メモリにデコードされたトラックのみ';
+
+  @override
+  String get fxLatchRelease => 'エフェクトを解除';
+
+  @override
+  String get fxLatchHold => '指を離してもエフェクトを保持';
+
+  @override
+  String get errorNotOnSoundcloud => 'このトラックは SoundCloud にありません';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud にありません';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'トラック：$count';
+  }
 }

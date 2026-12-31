@@ -193,4 +193,42 @@ class AppLocalizationsNl extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay niet bereikbaar: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Kies een track…';
+
+  @override
+  String get searchTrackHint => 'Zoek een track…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: na een scratch gaat de track door alsof er niets gebeurd is';
+
+  @override
+  String get fxNeedsDecoded =>
+      'Alleen voor tracks die in het geheugen zijn gedecodeerd';
+
+  @override
+  String get fxLatchRelease => 'Effect loslaten';
+
+  @override
+  String get fxLatchHold => 'Effect vasthouden zonder vinger';
+
+  @override
+  String get errorNotOnSoundcloud => 'De track staat niet op SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · niet op SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Tracks: $count';
+  }
 }

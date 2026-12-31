@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Не знайшов наступного треку – додай якийсь у чергу",
   "toastPickingNext": "Вибираю наступний трек…",
   "toastCannotPlay": "Не вдається відтворити «{title}» – пропускаю",
-  "relayUnavailable": "Relay недоступний: {error}"
+  "relayUnavailable": "Relay недоступний: {error}",
+  "deckPickTrack": "Обери трек…",
+  "searchTrackHint": "Знайти трек…",
+  "slipTooltip": "Slip: після скретчу трек продовжується, ніби нічого не було",
+  "fxNeedsDecoded": "Лише для треків, декодованих у пам’ять",
+  "fxLatchRelease": "Відпустити ефект",
+  "fxLatchHold": "Утримувати ефект без пальця",
+  "errorNotOnSoundcloud": "Цього треку немає на SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · немає на SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Треків: {count}"
 }

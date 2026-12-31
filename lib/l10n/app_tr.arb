@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Başka parça bulunamadı – sıraya bir şey ekle",
   "toastPickingNext": "Sonraki parça seçiliyor…",
   "toastCannotPlay": "“{title}” çalınamıyor – atlanıyor",
-  "relayUnavailable": "Relay kullanılamıyor: {error}"
+  "relayUnavailable": "Relay kullanılamıyor: {error}",
+  "deckPickTrack": "Bir parça seç…",
+  "searchTrackHint": "Parça ara…",
+  "slipTooltip": "Slip: scratch’ten sonra parça hiçbir şey olmamış gibi devam eder",
+  "fxNeedsDecoded": "Yalnızca belleğe çözülmüş parçalar için",
+  "fxLatchRelease": "Efekti bırak",
+  "fxLatchHold": "Efekti parmak olmadan tut",
+  "errorNotOnSoundcloud": "Parça SoundCloud’da yok",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud’da yok",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Parça: {count}"
 }

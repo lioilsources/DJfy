@@ -119,8 +119,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -128,9 +127,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -507,6 +504,66 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Relay nedostupný: {error}'**
   String relayUnavailable(String error);
+
+  /// Empty deck button: opens the search to pick a track.
+  ///
+  /// In cs, this message translates to:
+  /// **'Vybrat skladbu…'**
+  String get deckPickTrack;
+
+  /// Search bar label above the decks while idle.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hledat skladbu…'**
+  String get searchTrackHint;
+
+  /// Tooltip of the Slip toggle on the record.
+  ///
+  /// In cs, this message translates to:
+  /// **'Slip: po scratchi skladba pokračuje, jako by nebyl'**
+  String get slipTooltip;
+
+  /// Tooltip on an FX that needs the track decoded into memory.
+  ///
+  /// In cs, this message translates to:
+  /// **'Jen u skladby dekódované do paměti'**
+  String get fxNeedsDecoded;
+
+  /// Tooltip of the FX latch button when latched.
+  ///
+  /// In cs, this message translates to:
+  /// **'Uvolnit efekt'**
+  String get fxLatchRelease;
+
+  /// Tooltip of the FX latch button when not latched.
+  ///
+  /// In cs, this message translates to:
+  /// **'Podržet efekt i bez prstu'**
+  String get fxLatchHold;
+
+  /// Deck error when the track has no SoundCloud stream.
+  ///
+  /// In cs, this message translates to:
+  /// **'Skladba není na SoundCloudu'**
+  String get errorNotOnSoundcloud;
+
+  /// Search result subtitle for a track not on SoundCloud.
+  ///
+  /// In cs, this message translates to:
+  /// **'{artist} · není na SoundCloudu'**
+  String trackNotOnSoundcloud(String artist);
+
+  /// Snackbar after loading a track onto a deck.
+  ///
+  /// In cs, this message translates to:
+  /// **'{title} → DECK {id}'**
+  String trackSentToDeck(String title, int id);
+
+  /// Number of tracks in the loaded smart playlist (seed included).
+  ///
+  /// In cs, this message translates to:
+  /// **'Skladeb: {count}'**
+  String playlistTrackCount(int count);
 }
 
 class _AppLocalizationsDelegate

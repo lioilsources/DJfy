@@ -192,4 +192,41 @@ class AppLocalizationsFi extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay ei käytettävissä: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Valitse kappale…';
+
+  @override
+  String get searchTrackHint => 'Hae kappaletta…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: scratchin jälkeen kappale jatkuu kuin mitään ei olisi tapahtunut';
+
+  @override
+  String get fxNeedsDecoded => 'Vain muistiin dekoodatuille kappaleille';
+
+  @override
+  String get fxLatchRelease => 'Vapauta efekti';
+
+  @override
+  String get fxLatchHold => 'Pidä efekti ilman sormea';
+
+  @override
+  String get errorNotOnSoundcloud => 'Kappale ei ole SoundCloudissa';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · ei SoundCloudissa';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Kappaleita: $count';
+  }
 }

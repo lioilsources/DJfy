@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Δεν βρέθηκε επόμενο κομμάτι – πρόσθεσε κάποιο στην ουρά",
   "toastPickingNext": "Επιλέγω το επόμενο κομμάτι…",
   "toastCannotPlay": "Δεν παίζει το «{title}» – παράλειψη",
-  "relayUnavailable": "Το relay δεν είναι διαθέσιμο: {error}"
+  "relayUnavailable": "Το relay δεν είναι διαθέσιμο: {error}",
+  "deckPickTrack": "Διάλεξε ένα κομμάτι…",
+  "searchTrackHint": "Αναζήτηση κομματιού…",
+  "slipTooltip": "Slip: μετά το scratch το κομμάτι συνεχίζει σαν να μη συνέβη τίποτα",
+  "fxNeedsDecoded": "Μόνο για κομμάτια αποκωδικοποιημένα στη μνήμη",
+  "fxLatchRelease": "Άφησε το εφέ",
+  "fxLatchHold": "Κράτα το εφέ χωρίς δάχτυλο",
+  "errorNotOnSoundcloud": "Το κομμάτι δεν υπάρχει στο SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · δεν υπάρχει στο SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Κομμάτια: {count}"
 }

@@ -53,5 +53,15 @@
   "toastNoNextTrack": "ಮುಂದಿನ ಟ್ರ್ಯಾಕ್ ಸಿಗಲಿಲ್ಲ – ಸರತಿಗೆ ಏನಾದರೂ ಸೇರಿಸಿ",
   "toastPickingNext": "ಮುಂದಿನ ಟ್ರ್ಯಾಕ್ ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತಿದೆ…",
   "toastCannotPlay": "“{title}” ಪ್ಲೇ ಆಗುತ್ತಿಲ್ಲ – ಬಿಟ್ಟುಬಿಡಲಾಗುತ್ತಿದೆ",
-  "relayUnavailable": "ರಿಲೇ ಲಭ್ಯವಿಲ್ಲ: {error}"
+  "relayUnavailable": "ರಿಲೇ ಲಭ್ಯವಿಲ್ಲ: {error}",
+  "deckPickTrack": "ಟ್ರ್ಯಾಕ್ ಆಯ್ಕೆಮಾಡಿ…",
+  "searchTrackHint": "ಟ್ರ್ಯಾಕ್ ಹುಡುಕಿ…",
+  "slipTooltip": "Slip: ಸ್ಕ್ರ್ಯಾಚ್ ನಂತರ ಟ್ರ್ಯಾಕ್ ಏನೂ ಆಗಿಲ್ಲವೆಂಬಂತೆ ಮುಂದುವರಿಯುತ್ತದೆ",
+  "fxNeedsDecoded": "ಮೆಮೊರಿಗೆ ಡಿಕೋಡ್ ಮಾಡಿದ ಟ್ರ್ಯಾಕ್‌ಗಳಿಗೆ ಮಾತ್ರ",
+  "fxLatchRelease": "ಎಫೆಕ್ಟ್ ಬಿಡಿ",
+  "fxLatchHold": "ಬೆರಳಿಲ್ಲದೆ ಎಫೆಕ್ಟ್ ಹಿಡಿದಿಡಿ",
+  "errorNotOnSoundcloud": "ಟ್ರ್ಯಾಕ್ SoundCloud ನಲ್ಲಿ ಇಲ್ಲ",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud ನಲ್ಲಿ ಇಲ್ಲ",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ಟ್ರ್ಯಾಕ್‌ಗಳು: {count}"
 }

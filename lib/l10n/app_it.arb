@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Nessun altro brano trovato – aggiungine uno alla coda",
   "toastPickingNext": "Scelgo il prossimo brano…",
   "toastCannotPlay": "Impossibile riprodurre «{title}» – salto",
-  "relayUnavailable": "Relay non disponibile: {error}"
+  "relayUnavailable": "Relay non disponibile: {error}",
+  "deckPickTrack": "Scegli un brano…",
+  "searchTrackHint": "Cerca un brano…",
+  "slipTooltip": "Slip: dopo uno scratch il brano prosegue come se niente fosse",
+  "fxNeedsDecoded": "Solo per i brani decodificati in memoria",
+  "fxLatchRelease": "Rilascia l’effetto",
+  "fxLatchHold": "Mantieni l’effetto senza il dito",
+  "errorNotOnSoundcloud": "Il brano non è su SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · non è su SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Brani: {count}"
 }

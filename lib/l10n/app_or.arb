@@ -53,5 +53,15 @@
   "toastNoNextTrack": "ପରବର୍ତ୍ତୀ ଟ୍ରାକ୍ ମିଳିଲା ନାହିଁ – ଧାଡ଼ିରେ କିଛି ଯୋଡ଼ନ୍ତୁ",
   "toastPickingNext": "ପରବର୍ତ୍ତୀ ଟ୍ରାକ୍ ବାଛୁଛି…",
   "toastCannotPlay": "“{title}” ବଜାଯାଇପାରୁନି – ଛାଡ଼ୁଛି",
-  "relayUnavailable": "ରିଲେ ଉପଲବ୍ଧ ନାହିଁ: {error}"
+  "relayUnavailable": "ରିଲେ ଉପଲବ୍ଧ ନାହିଁ: {error}",
+  "deckPickTrack": "ଏକ ଟ୍ରାକ୍ ବାଛନ୍ତୁ…",
+  "searchTrackHint": "ଟ୍ରାକ୍ ଖୋଜନ୍ତୁ…",
+  "slipTooltip": "Slip: ସ୍କ୍ରାଚ୍ ପରେ ଟ୍ରାକ୍ କିଛି ହୋଇନଥିବା ପରି ଚାଲିଥାଏ",
+  "fxNeedsDecoded": "କେବଳ ମେମୋରୀରେ ଡିକୋଡ୍ ହୋଇଥିବା ଟ୍ରାକ୍ ପାଇଁ",
+  "fxLatchRelease": "ଇଫେକ୍ଟ ଛାଡନ୍ତୁ",
+  "fxLatchHold": "ଆଙ୍ଗୁଠି ବିନା ଇଫେକ୍ଟ ଧରି ରଖନ୍ତୁ",
+  "errorNotOnSoundcloud": "ଟ୍ରାକ୍ SoundCloud ରେ ନାହିଁ",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud ରେ ନାହିଁ",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ଟ୍ରାକ୍: {count}"
 }

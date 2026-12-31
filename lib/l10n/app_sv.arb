@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Hittade inget nästa spår – lägg till något i kön",
   "toastPickingNext": "Väljer nästa spår…",
   "toastCannotPlay": "Kan inte spela ”{title}” – hoppar över",
-  "relayUnavailable": "Relay inte tillgänglig: {error}"
+  "relayUnavailable": "Relay inte tillgänglig: {error}",
+  "deckPickTrack": "Välj ett spår…",
+  "searchTrackHint": "Sök efter ett spår…",
+  "slipTooltip": "Slip: efter en scratch fortsätter spåret som om inget hänt",
+  "fxNeedsDecoded": "Bara för spår som avkodats i minnet",
+  "fxLatchRelease": "Släpp effekten",
+  "fxLatchHold": "Håll effekten utan finger",
+  "errorNotOnSoundcloud": "Spåret finns inte på SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · finns inte på SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Spår: {count}"
 }

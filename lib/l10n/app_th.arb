@@ -53,5 +53,15 @@
   "toastNoNextTrack": "ไม่พบแทร็กถัดไป – เพิ่มเพลงลงคิวหน่อย",
   "toastPickingNext": "กำลังเลือกแทร็กถัดไป…",
   "toastCannotPlay": "เล่น “{title}” ไม่ได้ – ข้าม",
-  "relayUnavailable": "ใช้รีเลย์ไม่ได้: {error}"
+  "relayUnavailable": "ใช้รีเลย์ไม่ได้: {error}",
+  "deckPickTrack": "เลือกแทร็ก…",
+  "searchTrackHint": "ค้นหาแทร็ก…",
+  "slipTooltip": "Slip: หลังสแครช แทร็กจะเล่นต่อเหมือนไม่มีอะไรเกิดขึ้น",
+  "fxNeedsDecoded": "ใช้ได้เฉพาะแทร็กที่ถอดรหัสลงหน่วยความจำ",
+  "fxLatchRelease": "ปล่อยเอฟเฟกต์",
+  "fxLatchHold": "ค้างเอฟเฟกต์ไว้โดยไม่ต้องใช้นิ้ว",
+  "errorNotOnSoundcloud": "ไม่มีแทร็กนี้บน SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · ไม่มีบน SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "แทร็ก: {count}"
 }

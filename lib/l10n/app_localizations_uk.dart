@@ -191,4 +191,41 @@ class AppLocalizationsUk extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay недоступний: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Обери трек…';
+
+  @override
+  String get searchTrackHint => 'Знайти трек…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: після скретчу трек продовжується, ніби нічого не було';
+
+  @override
+  String get fxNeedsDecoded => 'Лише для треків, декодованих у пам’ять';
+
+  @override
+  String get fxLatchRelease => 'Відпустити ефект';
+
+  @override
+  String get fxLatchHold => 'Утримувати ефект без пальця';
+
+  @override
+  String get errorNotOnSoundcloud => 'Цього треку немає на SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · немає на SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Треків: $count';
+  }
 }

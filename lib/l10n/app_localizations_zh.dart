@@ -188,6 +188,42 @@ class AppLocalizationsZh extends AppLocalizations {
   String relayUnavailable(String error) {
     return '中继不可用：$error';
   }
+
+  @override
+  String get deckPickTrack => '选择曲目…';
+
+  @override
+  String get searchTrackHint => '搜索曲目…';
+
+  @override
+  String get slipTooltip => 'Slip：搓碟之后曲目会继续播放，就像什么都没发生过';
+
+  @override
+  String get fxNeedsDecoded => '仅适用于已解码到内存的曲目';
+
+  @override
+  String get fxLatchRelease => '松开效果';
+
+  @override
+  String get fxLatchHold => '不按住手指也保持效果';
+
+  @override
+  String get errorNotOnSoundcloud => 'SoundCloud 上没有这首曲目';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud 上没有';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return '曲目：$count';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -374,6 +410,42 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String relayUnavailable(String error) {
     return '中继不可用：$error';
   }
+
+  @override
+  String get deckPickTrack => '选择曲目…';
+
+  @override
+  String get searchTrackHint => '搜索曲目…';
+
+  @override
+  String get slipTooltip => 'Slip：搓碟之后曲目会继续播放，就像什么都没发生过';
+
+  @override
+  String get fxNeedsDecoded => '仅适用于已解码到内存的曲目';
+
+  @override
+  String get fxLatchRelease => '松开效果';
+
+  @override
+  String get fxLatchHold => '不按住手指也保持效果';
+
+  @override
+  String get errorNotOnSoundcloud => 'SoundCloud 上没有这首曲目';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud 上没有';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return '曲目：$count';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -559,5 +631,41 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   @override
   String relayUnavailable(String error) {
     return '中繼無法使用：$error';
+  }
+
+  @override
+  String get deckPickTrack => '選擇曲目…';
+
+  @override
+  String get searchTrackHint => '搜尋曲目…';
+
+  @override
+  String get slipTooltip => 'Slip：刷碟之後曲目會繼續播放，就像什麼都沒發生過';
+
+  @override
+  String get fxNeedsDecoded => '僅適用於已解碼到記憶體的曲目';
+
+  @override
+  String get fxLatchRelease => '放開效果';
+
+  @override
+  String get fxLatchHold => '不按住手指也保持效果';
+
+  @override
+  String get errorNotOnSoundcloud => 'SoundCloud 上沒有這首曲目';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud 上沒有';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return '曲目：$count';
   }
 }

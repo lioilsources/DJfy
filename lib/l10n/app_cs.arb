@@ -263,5 +263,63 @@
         "type": "String"
       }
     }
+  },
+  "deckPickTrack": "Vybrat skladbu…",
+  "@deckPickTrack": {
+    "description": "Empty deck button: opens the search to pick a track."
+  },
+  "searchTrackHint": "Hledat skladbu…",
+  "@searchTrackHint": {
+    "description": "Search bar label above the decks while idle."
+  },
+  "slipTooltip": "Slip: po scratchi skladba pokračuje, jako by nebyl",
+  "@slipTooltip": {
+    "description": "Tooltip of the Slip toggle on the record."
+  },
+  "fxNeedsDecoded": "Jen u skladby dekódované do paměti",
+  "@fxNeedsDecoded": {
+    "description": "Tooltip on an FX that needs the track decoded into memory."
+  },
+  "fxLatchRelease": "Uvolnit efekt",
+  "@fxLatchRelease": {
+    "description": "Tooltip of the FX latch button when latched."
+  },
+  "fxLatchHold": "Podržet efekt i bez prstu",
+  "@fxLatchHold": {
+    "description": "Tooltip of the FX latch button when not latched."
+  },
+  "errorNotOnSoundcloud": "Skladba není na SoundCloudu",
+  "@errorNotOnSoundcloud": {
+    "description": "Deck error when the track has no SoundCloud stream."
+  },
+  "trackNotOnSoundcloud": "{artist} · není na SoundCloudu",
+  "@trackNotOnSoundcloud": {
+    "description": "Search result subtitle for a track not on SoundCloud.",
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "trackSentToDeck": "{title} → DECK {id}",
+  "@trackSentToDeck": {
+    "description": "Snackbar after loading a track onto a deck.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "playlistTrackCount": "Skladeb: {count}",
+  "@playlistTrackCount": {
+    "description": "Number of tracks in the loaded smart playlist (seed included).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

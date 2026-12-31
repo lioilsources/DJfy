@@ -53,5 +53,15 @@
   "toastNoNextTrack": "次のトラックが見つかりません – キューに追加してください",
   "toastPickingNext": "次のトラックを選んでいます…",
   "toastCannotPlay": "「{title}」を再生できません – スキップします",
-  "relayUnavailable": "リレーに接続できません: {error}"
+  "relayUnavailable": "リレーに接続できません: {error}",
+  "deckPickTrack": "トラックを選ぶ…",
+  "searchTrackHint": "トラックを検索…",
+  "slipTooltip": "Slip：スクラッチの後も、何もなかったようにトラックが進みます",
+  "fxNeedsDecoded": "メモリにデコードされたトラックのみ",
+  "fxLatchRelease": "エフェクトを解除",
+  "fxLatchHold": "指を離してもエフェクトを保持",
+  "errorNotOnSoundcloud": "このトラックは SoundCloud にありません",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud にありません",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "トラック：{count}"
 }

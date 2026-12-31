@@ -192,4 +192,41 @@ class AppLocalizationsTe extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'రిలే అందుబాటులో లేదు: $error';
   }
+
+  @override
+  String get deckPickTrack => 'ట్రాక్‌ను ఎంచుకోండి…';
+
+  @override
+  String get searchTrackHint => 'ట్రాక్ కోసం వెతకండి…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: స్క్రాచ్ తర్వాత ట్రాక్ ఏమీ జరగనట్లే కొనసాగుతుంది';
+
+  @override
+  String get fxNeedsDecoded => 'మెమరీలోకి డీకోడ్ చేసిన ట్రాక్‌లకు మాత్రమే';
+
+  @override
+  String get fxLatchRelease => 'ఎఫెక్ట్‌ను వదలండి';
+
+  @override
+  String get fxLatchHold => 'వేలు లేకుండా ఎఫెక్ట్‌ను పట్టుకోండి';
+
+  @override
+  String get errorNotOnSoundcloud => 'ఈ ట్రాక్ SoundCloudలో లేదు';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloudలో లేదు';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'ట్రాక్‌లు: $count';
+  }
 }

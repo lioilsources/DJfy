@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Nem találtam következő számot – adj hozzá egyet a sorhoz",
   "toastPickingNext": "A következő szám kiválasztása…",
   "toastCannotPlay": "A(z) „{title}” nem játszható le – kihagyom",
-  "relayUnavailable": "A relay nem elérhető: {error}"
+  "relayUnavailable": "A relay nem elérhető: {error}",
+  "deckPickTrack": "Válassz egy számot…",
+  "searchTrackHint": "Szám keresése…",
+  "slipTooltip": "Slip: scratch után a szám úgy folytatódik, mintha mi sem történt volna",
+  "fxNeedsDecoded": "Csak a memóriába dekódolt számoknál",
+  "fxLatchRelease": "Effekt elengedése",
+  "fxLatchHold": "Effekt tartása ujj nélkül",
+  "errorNotOnSoundcloud": "A szám nincs a SoundCloudon",
+  "trackNotOnSoundcloud": "{artist} · nincs a SoundCloudon",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Számok: {count}"
 }

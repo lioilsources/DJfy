@@ -53,5 +53,15 @@
   "toastNoNextTrack": "पुढचा ट्रॅक सापडला नाही – रांगेत काहीतरी जोडा",
   "toastPickingNext": "पुढचा ट्रॅक निवडत आहे…",
   "toastCannotPlay": "“{title}” वाजवता येत नाही – वगळत आहे",
-  "relayUnavailable": "रिले उपलब्ध नाही: {error}"
+  "relayUnavailable": "रिले उपलब्ध नाही: {error}",
+  "deckPickTrack": "ट्रॅक निवडा…",
+  "searchTrackHint": "ट्रॅक शोधा…",
+  "slipTooltip": "Slip: स्क्रॅचनंतर ट्रॅक काही झालेच नाही असा पुढे चालू राहतो",
+  "fxNeedsDecoded": "फक्त मेमरीत डिकोड केलेल्या ट्रॅकसाठी",
+  "fxLatchRelease": "इफेक्ट सोडा",
+  "fxLatchHold": "बोटाशिवायही इफेक्ट धरून ठेवा",
+  "errorNotOnSoundcloud": "हा ट्रॅक SoundCloud वर नाही",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud वर नाही",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ट्रॅक: {count}"
 }

@@ -53,5 +53,15 @@
   "toastNoNextTrack": "తదుపరి ట్రాక్ దొరకలేదు – క్యూలో ఏదైనా జోడించండి",
   "toastPickingNext": "తదుపరి ట్రాక్‌ను ఎంచుకుంటోంది…",
   "toastCannotPlay": "“{title}” ప్లే కావడం లేదు – దాటవేస్తోంది",
-  "relayUnavailable": "రిలే అందుబాటులో లేదు: {error}"
+  "relayUnavailable": "రిలే అందుబాటులో లేదు: {error}",
+  "deckPickTrack": "ట్రాక్‌ను ఎంచుకోండి…",
+  "searchTrackHint": "ట్రాక్ కోసం వెతకండి…",
+  "slipTooltip": "Slip: స్క్రాచ్ తర్వాత ట్రాక్ ఏమీ జరగనట్లే కొనసాగుతుంది",
+  "fxNeedsDecoded": "మెమరీలోకి డీకోడ్ చేసిన ట్రాక్‌లకు మాత్రమే",
+  "fxLatchRelease": "ఎఫెక్ట్‌ను వదలండి",
+  "fxLatchHold": "వేలు లేకుండా ఎఫెక్ట్‌ను పట్టుకోండి",
+  "errorNotOnSoundcloud": "ఈ ట్రాక్ SoundCloudలో లేదు",
+  "trackNotOnSoundcloud": "{artist} · SoundCloudలో లేదు",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ట్రాక్‌లు: {count}"
 }

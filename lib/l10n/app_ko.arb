@@ -53,5 +53,15 @@
   "toastNoNextTrack": "다음 트랙을 찾지 못했어요 – 대기열에 추가해 주세요",
   "toastPickingNext": "다음 트랙을 고르는 중…",
   "toastCannotPlay": "'{title}'을(를) 재생할 수 없어 건너뜁니다",
-  "relayUnavailable": "릴레이에 연결할 수 없음: {error}"
+  "relayUnavailable": "릴레이에 연결할 수 없음: {error}",
+  "deckPickTrack": "트랙 선택…",
+  "searchTrackHint": "트랙 검색…",
+  "slipTooltip": "Slip: 스크래치 후에도 트랙은 아무 일 없었던 듯 이어집니다",
+  "fxNeedsDecoded": "메모리에 디코딩된 트랙에서만 사용할 수 있어요",
+  "fxLatchRelease": "이펙트 해제",
+  "fxLatchHold": "손을 떼도 이펙트 유지",
+  "errorNotOnSoundcloud": "SoundCloud에 없는 트랙이에요",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud에 없음",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "트랙: {count}"
 }

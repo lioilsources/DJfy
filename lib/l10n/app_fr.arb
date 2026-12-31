@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Aucun autre morceau trouvé – ajoutes-en un à la file",
   "toastPickingNext": "Choix du morceau suivant…",
   "toastCannotPlay": "Impossible de lire « {title} » – on passe",
-  "relayUnavailable": "Relais indisponible : {error}"
+  "relayUnavailable": "Relais indisponible : {error}",
+  "deckPickTrack": "Choisis un morceau…",
+  "searchTrackHint": "Cherche un morceau…",
+  "slipTooltip": "Slip : après un scratch, le morceau continue comme si de rien n’était",
+  "fxNeedsDecoded": "Uniquement pour les morceaux décodés en mémoire",
+  "fxLatchRelease": "Relâcher l’effet",
+  "fxLatchHold": "Maintenir l’effet sans le doigt",
+  "errorNotOnSoundcloud": "Le morceau n’est pas sur SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · pas sur SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Morceaux : {count}"
 }

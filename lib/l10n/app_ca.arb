@@ -53,5 +53,15 @@
   "toastNoNextTrack": "No he trobat cap altra pista – afegeix-ne una a la cua",
   "toastPickingNext": "Triant la pista següent…",
   "toastCannotPlay": "No es pot reproduir «{title}» – la salto",
-  "relayUnavailable": "Relay no disponible: {error}"
+  "relayUnavailable": "Relay no disponible: {error}",
+  "deckPickTrack": "Tria una pista…",
+  "searchTrackHint": "Cerca una pista…",
+  "slipTooltip": "Slip: després d’un scratch la pista continua com si res",
+  "fxNeedsDecoded": "Només per a pistes descodificades a la memòria",
+  "fxLatchRelease": "Deixa anar l’efecte",
+  "fxLatchHold": "Mantén l’efecte sense el dit",
+  "errorNotOnSoundcloud": "La pista no és a SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · no és a SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Pistes: {count}"
 }

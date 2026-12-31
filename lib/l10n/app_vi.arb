@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Không tìm thấy bản tiếp theo – hãy thêm một bản vào hàng chờ",
   "toastPickingNext": "Đang chọn bản tiếp theo…",
   "toastCannotPlay": "Không phát được “{title}” – bỏ qua",
-  "relayUnavailable": "Relay không khả dụng: {error}"
+  "relayUnavailable": "Relay không khả dụng: {error}",
+  "deckPickTrack": "Chọn bản nhạc…",
+  "searchTrackHint": "Tìm bản nhạc…",
+  "slipTooltip": "Slip: sau khi scratch, bản nhạc tiếp tục như chưa có chuyện gì",
+  "fxNeedsDecoded": "Chỉ dùng cho bản nhạc đã giải mã vào bộ nhớ",
+  "fxLatchRelease": "Thả hiệu ứng",
+  "fxLatchHold": "Giữ hiệu ứng mà không cần ngón tay",
+  "errorNotOnSoundcloud": "Bản nhạc này không có trên SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · không có trên SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Số bản nhạc: {count}"
 }

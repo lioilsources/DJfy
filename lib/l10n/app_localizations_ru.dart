@@ -191,4 +191,41 @@ class AppLocalizationsRu extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay недоступен: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Выбери трек…';
+
+  @override
+  String get searchTrackHint => 'Найти трек…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: после скретча трек продолжается, как будто ничего не было';
+
+  @override
+  String get fxNeedsDecoded => 'Только для треков, декодированных в память';
+
+  @override
+  String get fxLatchRelease => 'Отпустить эффект';
+
+  @override
+  String get fxLatchHold => 'Удерживать эффект без пальца';
+
+  @override
+  String get errorNotOnSoundcloud => 'Этого трека нет на SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · нет на SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Треков: $count';
+  }
 }

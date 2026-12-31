@@ -192,4 +192,41 @@ class AppLocalizationsVi extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay không khả dụng: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Chọn bản nhạc…';
+
+  @override
+  String get searchTrackHint => 'Tìm bản nhạc…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: sau khi scratch, bản nhạc tiếp tục như chưa có chuyện gì';
+
+  @override
+  String get fxNeedsDecoded => 'Chỉ dùng cho bản nhạc đã giải mã vào bộ nhớ';
+
+  @override
+  String get fxLatchRelease => 'Thả hiệu ứng';
+
+  @override
+  String get fxLatchHold => 'Giữ hiệu ứng mà không cần ngón tay';
+
+  @override
+  String get errorNotOnSoundcloud => 'Bản nhạc này không có trên SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · không có trên SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Số bản nhạc: $count';
+  }
 }

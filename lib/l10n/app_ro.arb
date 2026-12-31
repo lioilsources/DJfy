@@ -53,5 +53,15 @@
   "toastNoNextTrack": "N-am găsit altă piesă – adaugă una în coadă",
   "toastPickingNext": "Aleg următoarea piesă…",
   "toastCannotPlay": "Nu pot reda „{title}” – trec peste",
-  "relayUnavailable": "Relay indisponibil: {error}"
+  "relayUnavailable": "Relay indisponibil: {error}",
+  "deckPickTrack": "Alege o piesă…",
+  "searchTrackHint": "Caută o piesă…",
+  "slipTooltip": "Slip: după un scratch piesa continuă ca și cum nu s-ar fi întâmplat nimic",
+  "fxNeedsDecoded": "Doar pentru piese decodate în memorie",
+  "fxLatchRelease": "Eliberează efectul",
+  "fxLatchHold": "Ține efectul și fără deget",
+  "errorNotOnSoundcloud": "Piesa nu e pe SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · nu e pe SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Piese: {count}"
 }

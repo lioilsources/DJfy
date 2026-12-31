@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Seuraavaa kappaletta ei löytynyt – lisää jokin jonoon",
   "toastPickingNext": "Valitaan seuraavaa kappaletta…",
   "toastCannotPlay": "Kappaletta ”{title}” ei voi toistaa – ohitetaan",
-  "relayUnavailable": "Relay ei käytettävissä: {error}"
+  "relayUnavailable": "Relay ei käytettävissä: {error}",
+  "deckPickTrack": "Valitse kappale…",
+  "searchTrackHint": "Hae kappaletta…",
+  "slipTooltip": "Slip: scratchin jälkeen kappale jatkuu kuin mitään ei olisi tapahtunut",
+  "fxNeedsDecoded": "Vain muistiin dekoodatuille kappaleille",
+  "fxLatchRelease": "Vapauta efekti",
+  "fxLatchHold": "Pidä efekti ilman sormea",
+  "errorNotOnSoundcloud": "Kappale ei ole SoundCloudissa",
+  "trackNotOnSoundcloud": "{artist} · ei SoundCloudissa",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Kappaleita: {count}"
 }

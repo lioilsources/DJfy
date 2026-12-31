@@ -191,4 +191,41 @@ class AppLocalizationsId extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay tidak tersedia: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Pilih trek…';
+
+  @override
+  String get searchTrackHint => 'Cari trek…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: setelah scratch, trek lanjut seolah tak terjadi apa-apa';
+
+  @override
+  String get fxNeedsDecoded => 'Hanya untuk trek yang didekode ke memori';
+
+  @override
+  String get fxLatchRelease => 'Lepas efek';
+
+  @override
+  String get fxLatchHold => 'Tahan efek tanpa jari';
+
+  @override
+  String get errorNotOnSoundcloud => 'Trek tidak ada di SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · tidak ada di SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Trek: $count';
+  }
 }

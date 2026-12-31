@@ -191,4 +191,40 @@ class AppLocalizationsAr extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'خادم الترحيل غير متاح: $error';
   }
+
+  @override
+  String get deckPickTrack => 'اختر مقطعًا…';
+
+  @override
+  String get searchTrackHint => 'ابحث عن مقطع…';
+
+  @override
+  String get slipTooltip => 'Slip: بعد السكراتش يواصل المقطع كأن شيئًا لم يحدث';
+
+  @override
+  String get fxNeedsDecoded => 'فقط للمقاطع المفكوكة في الذاكرة';
+
+  @override
+  String get fxLatchRelease => 'حرّر التأثير';
+
+  @override
+  String get fxLatchHold => 'أبقِ التأثير دون إصبع';
+
+  @override
+  String get errorNotOnSoundcloud => 'المقطع غير متوفر على SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · غير متوفر على SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'المقاطع: $count';
+  }
 }

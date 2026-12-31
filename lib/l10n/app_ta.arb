@@ -53,5 +53,15 @@
   "toastNoNextTrack": "அடுத்த டிராக் கிடைக்கவில்லை – வரிசையில் ஏதாவது சேர்க்கவும்",
   "toastPickingNext": "அடுத்த டிராக்கைத் தேர்ந்தெடுக்கிறது…",
   "toastCannotPlay": "“{title}” இயக்க முடியவில்லை – தவிர்க்கிறது",
-  "relayUnavailable": "ரிலே கிடைக்கவில்லை: {error}"
+  "relayUnavailable": "ரிலே கிடைக்கவில்லை: {error}",
+  "deckPickTrack": "ஒரு டிராக்கைத் தேர்ந்தெடுக்கவும்…",
+  "searchTrackHint": "டிராக்கைத் தேடவும்…",
+  "slipTooltip": "Slip: ஸ்கிராட்சுக்குப் பிறகு டிராக் எதுவும் நடக்காதது போல் தொடரும்",
+  "fxNeedsDecoded": "நினைவகத்தில் டிகோட் செய்யப்பட்ட டிராக்குகளுக்கு மட்டும்",
+  "fxLatchRelease": "எஃபெக்டை விடுவிக்கவும்",
+  "fxLatchHold": "விரல் இல்லாமலும் எஃபெக்டைப் பிடித்திருக்கவும்",
+  "errorNotOnSoundcloud": "டிராக் SoundCloud-இல் இல்லை",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud-இல் இல்லை",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "டிராக்குகள்: {count}"
 }

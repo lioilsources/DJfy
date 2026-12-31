@@ -53,5 +53,15 @@
   "toastNoNextTrack": "Nenašiel som ďalšiu skladbu – pridaj nejakú do fronty",
   "toastPickingNext": "Vyberám ďalšiu skladbu…",
   "toastCannotPlay": "Nedá sa prehrať „{title}“ – preskakujem",
-  "relayUnavailable": "Relay nedostupný: {error}"
+  "relayUnavailable": "Relay nedostupný: {error}",
+  "deckPickTrack": "Vyber skladbu…",
+  "searchTrackHint": "Hľadať skladbu…",
+  "slipTooltip": "Slip: po scratchi skladba pokračuje, akoby sa nič nestalo",
+  "fxNeedsDecoded": "Len pri skladbách dekódovaných do pamäte",
+  "fxLatchRelease": "Uvoľniť efekt",
+  "fxLatchHold": "Podržať efekt aj bez prsta",
+  "errorNotOnSoundcloud": "Skladba nie je na SoundCloude",
+  "trackNotOnSoundcloud": "{artist} · nie je na SoundCloude",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "Skladieb: {count}"
 }

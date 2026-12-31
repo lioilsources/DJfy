@@ -192,4 +192,41 @@ class AppLocalizationsKn extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'ರಿಲೇ ಲಭ್ಯವಿಲ್ಲ: $error';
   }
+
+  @override
+  String get deckPickTrack => 'ಟ್ರ್ಯಾಕ್ ಆಯ್ಕೆಮಾಡಿ…';
+
+  @override
+  String get searchTrackHint => 'ಟ್ರ್ಯಾಕ್ ಹುಡುಕಿ…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: ಸ್ಕ್ರ್ಯಾಚ್ ನಂತರ ಟ್ರ್ಯಾಕ್ ಏನೂ ಆಗಿಲ್ಲವೆಂಬಂತೆ ಮುಂದುವರಿಯುತ್ತದೆ';
+
+  @override
+  String get fxNeedsDecoded => 'ಮೆಮೊರಿಗೆ ಡಿಕೋಡ್ ಮಾಡಿದ ಟ್ರ್ಯಾಕ್‌ಗಳಿಗೆ ಮಾತ್ರ';
+
+  @override
+  String get fxLatchRelease => 'ಎಫೆಕ್ಟ್ ಬಿಡಿ';
+
+  @override
+  String get fxLatchHold => 'ಬೆರಳಿಲ್ಲದೆ ಎಫೆಕ್ಟ್ ಹಿಡಿದಿಡಿ';
+
+  @override
+  String get errorNotOnSoundcloud => 'ಟ್ರ್ಯಾಕ್ SoundCloud ನಲ್ಲಿ ಇಲ್ಲ';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud ನಲ್ಲಿ ಇಲ್ಲ';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'ಟ್ರ್ಯಾಕ್‌ಗಳು: $count';
+  }
 }

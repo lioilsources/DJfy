@@ -53,5 +53,15 @@
   "toastNoNextTrack": "ਅਗਲਾ ਟਰੈਕ ਨਹੀਂ ਮਿਲਿਆ – ਕਤਾਰ ਵਿੱਚ ਕੁਝ ਜੋੜੋ",
   "toastPickingNext": "ਅਗਲਾ ਟਰੈਕ ਚੁਣ ਰਹੇ ਹਾਂ…",
   "toastCannotPlay": "“{title}” ਨਹੀਂ ਚੱਲ ਸਕਦਾ – ਛੱਡ ਰਹੇ ਹਾਂ",
-  "relayUnavailable": "ਰਿਲੇ ਉਪਲਬਧ ਨਹੀਂ: {error}"
+  "relayUnavailable": "ਰਿਲੇ ਉਪਲਬਧ ਨਹੀਂ: {error}",
+  "deckPickTrack": "ਟਰੈਕ ਚੁਣੋ…",
+  "searchTrackHint": "ਟਰੈਕ ਲੱਭੋ…",
+  "slipTooltip": "Slip: ਸਕ੍ਰੈਚ ਤੋਂ ਬਾਅਦ ਟਰੈਕ ਇੰਝ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ ਜਿਵੇਂ ਕੁਝ ਹੋਇਆ ਹੀ ਨਾ ਹੋਵੇ",
+  "fxNeedsDecoded": "ਸਿਰਫ਼ ਮੈਮਰੀ ਵਿੱਚ ਡੀਕੋਡ ਕੀਤੇ ਟਰੈਕਾਂ ਲਈ",
+  "fxLatchRelease": "ਇਫ਼ੈਕਟ ਛੱਡੋ",
+  "fxLatchHold": "ਉਂਗਲ ਤੋਂ ਬਿਨਾਂ ਵੀ ਇਫ਼ੈਕਟ ਫੜੀ ਰੱਖੋ",
+  "errorNotOnSoundcloud": "ਟਰੈਕ SoundCloud ’ਤੇ ਨਹੀਂ ਹੈ",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud ’ਤੇ ਨਹੀਂ",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "ਟਰੈਕ: {count}"
 }

@@ -192,4 +192,41 @@ class AppLocalizationsOr extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'ରିଲେ ଉପଲବ୍ଧ ନାହିଁ: $error';
   }
+
+  @override
+  String get deckPickTrack => 'ଏକ ଟ୍ରାକ୍ ବାଛନ୍ତୁ…';
+
+  @override
+  String get searchTrackHint => 'ଟ୍ରାକ୍ ଖୋଜନ୍ତୁ…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: ସ୍କ୍ରାଚ୍ ପରେ ଟ୍ରାକ୍ କିଛି ହୋଇନଥିବା ପରି ଚାଲିଥାଏ';
+
+  @override
+  String get fxNeedsDecoded => 'କେବଳ ମେମୋରୀରେ ଡିକୋଡ୍ ହୋଇଥିବା ଟ୍ରାକ୍ ପାଇଁ';
+
+  @override
+  String get fxLatchRelease => 'ଇଫେକ୍ଟ ଛାଡନ୍ତୁ';
+
+  @override
+  String get fxLatchHold => 'ଆଙ୍ଗୁଠି ବିନା ଇଫେକ୍ଟ ଧରି ରଖନ୍ତୁ';
+
+  @override
+  String get errorNotOnSoundcloud => 'ଟ୍ରାକ୍ SoundCloud ରେ ନାହିଁ';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · SoundCloud ରେ ନାହିଁ';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'ଟ୍ରାକ୍: $count';
+  }
 }

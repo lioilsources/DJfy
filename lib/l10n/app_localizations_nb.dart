@@ -191,4 +191,41 @@ class AppLocalizationsNb extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'Relay ikke tilgjengelig: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Velg et spor…';
+
+  @override
+  String get searchTrackHint => 'Søk etter et spor…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: etter en scratch fortsetter sporet som om ingenting hadde skjedd';
+
+  @override
+  String get fxNeedsDecoded => 'Bare for spor som er dekodet i minnet';
+
+  @override
+  String get fxLatchRelease => 'Slipp effekten';
+
+  @override
+  String get fxLatchHold => 'Hold effekten uten finger';
+
+  @override
+  String get errorNotOnSoundcloud => 'Sporet finnes ikke på SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · finnes ikke på SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Spor: $count';
+  }
 }

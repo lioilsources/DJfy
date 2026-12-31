@@ -189,4 +189,41 @@ class AppLocalizationsTh extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'ใช้รีเลย์ไม่ได้: $error';
   }
+
+  @override
+  String get deckPickTrack => 'เลือกแทร็ก…';
+
+  @override
+  String get searchTrackHint => 'ค้นหาแทร็ก…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: หลังสแครช แทร็กจะเล่นต่อเหมือนไม่มีอะไรเกิดขึ้น';
+
+  @override
+  String get fxNeedsDecoded => 'ใช้ได้เฉพาะแทร็กที่ถอดรหัสลงหน่วยความจำ';
+
+  @override
+  String get fxLatchRelease => 'ปล่อยเอฟเฟกต์';
+
+  @override
+  String get fxLatchHold => 'ค้างเอฟเฟกต์ไว้โดยไม่ต้องใช้นิ้ว';
+
+  @override
+  String get errorNotOnSoundcloud => 'ไม่มีแทร็กนี้บน SoundCloud';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · ไม่มีบน SoundCloud';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'แทร็ก: $count';
+  }
 }

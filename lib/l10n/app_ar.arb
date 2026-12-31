@@ -53,5 +53,15 @@
   "toastNoNextTrack": "لم أجد مقطعًا آخر – أضف مقطعًا إلى قائمة الانتظار",
   "toastPickingNext": "جارٍ اختيار المقطع التالي…",
   "toastCannotPlay": "تعذّر تشغيل «{title}» – جارٍ التخطي",
-  "relayUnavailable": "خادم الترحيل غير متاح: {error}"
+  "relayUnavailable": "خادم الترحيل غير متاح: {error}",
+  "deckPickTrack": "اختر مقطعًا…",
+  "searchTrackHint": "ابحث عن مقطع…",
+  "slipTooltip": "Slip: بعد السكراتش يواصل المقطع كأن شيئًا لم يحدث",
+  "fxNeedsDecoded": "فقط للمقاطع المفكوكة في الذاكرة",
+  "fxLatchRelease": "حرّر التأثير",
+  "fxLatchHold": "أبقِ التأثير دون إصبع",
+  "errorNotOnSoundcloud": "المقطع غير متوفر على SoundCloud",
+  "trackNotOnSoundcloud": "{artist} · غير متوفر على SoundCloud",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "المقاطع: {count}"
 }

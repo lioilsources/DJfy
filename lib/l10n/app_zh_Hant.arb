@@ -53,5 +53,15 @@
   "toastNoNextTrack": "找不到下一首曲目——請在佇列中新增一首",
   "toastPickingNext": "正在挑選下一首曲目…",
   "toastCannotPlay": "無法播放「{title}」——略過",
-  "relayUnavailable": "中繼無法使用：{error}"
+  "relayUnavailable": "中繼無法使用：{error}",
+  "deckPickTrack": "選擇曲目…",
+  "searchTrackHint": "搜尋曲目…",
+  "slipTooltip": "Slip：刷碟之後曲目會繼續播放，就像什麼都沒發生過",
+  "fxNeedsDecoded": "僅適用於已解碼到記憶體的曲目",
+  "fxLatchRelease": "放開效果",
+  "fxLatchHold": "不按住手指也保持效果",
+  "errorNotOnSoundcloud": "SoundCloud 上沒有這首曲目",
+  "trackNotOnSoundcloud": "{artist} · SoundCloud 上沒有",
+  "trackSentToDeck": "{title} → DECK {id}",
+  "playlistTrackCount": "曲目：{count}"
 }

@@ -192,4 +192,41 @@ class AppLocalizationsHu extends AppLocalizations {
   String relayUnavailable(String error) {
     return 'A relay nem elérhető: $error';
   }
+
+  @override
+  String get deckPickTrack => 'Válassz egy számot…';
+
+  @override
+  String get searchTrackHint => 'Szám keresése…';
+
+  @override
+  String get slipTooltip =>
+      'Slip: scratch után a szám úgy folytatódik, mintha mi sem történt volna';
+
+  @override
+  String get fxNeedsDecoded => 'Csak a memóriába dekódolt számoknál';
+
+  @override
+  String get fxLatchRelease => 'Effekt elengedése';
+
+  @override
+  String get fxLatchHold => 'Effekt tartása ujj nélkül';
+
+  @override
+  String get errorNotOnSoundcloud => 'A szám nincs a SoundCloudon';
+
+  @override
+  String trackNotOnSoundcloud(String artist) {
+    return '$artist · nincs a SoundCloudon';
+  }
+
+  @override
+  String trackSentToDeck(String title, int id) {
+    return '$title → DECK $id';
+  }
+
+  @override
+  String playlistTrackCount(int count) {
+    return 'Számok: $count';
+  }
 }
